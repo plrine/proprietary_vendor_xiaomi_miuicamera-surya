@@ -17,7 +17,7 @@ diff --git a/smali/com/android/camera/module/video/RecorderController.smali b/sm
 index 03b7b1c..655d25b 100644
 --- a/smali/com/android/camera/module/video/RecorderController.smali
 +++ b/smali/com/android/camera/module/video/RecorderController.smali
-@@ -2995,9 +2995,7 @@
+@@ -2972,9 +2972,7 @@
  
      if-nez v4, :cond_16
  
@@ -27,8 +27,8 @@ index 03b7b1c..655d25b 100644
 +    goto :cond_15
  
      .line 79
-     invoke-static {}, LOooO0O0/OooO0Oo/OooO00o/OooO00o;->o0OOOOO()LOooO0O0/OooO0Oo/OooO00o/OooO00o;
-@@ -3420,7 +3418,7 @@
+     invoke-static {}, LOooO0O0/OooO0Oo/OooO00o/OooO00o;->o0OOOOo()LOooO0O0/OooO0Oo/OooO00o/OooO00o;
+@@ -3397,7 +3395,7 @@
  
      move-result v1
  
@@ -41,7 +41,7 @@ diff --git a/smali/com/android/camera/module/video/UserRecordSetting.smali b/sma
 index 5bfd035..6d10dfe 100644
 --- a/smali/com/android/camera/module/video/UserRecordSetting.smali
 +++ b/smali/com/android/camera/module/video/UserRecordSetting.smali
-@@ -2850,7 +2850,7 @@
+@@ -2864,7 +2864,7 @@
  
      const/4 v2, 0x1
  

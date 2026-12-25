@@ -5,7 +5,7 @@
 #
 
 # Inherit from the proprietary version
-$(call inherit-product, vendor/xiaomi/miuicamera-surya/surya/surya-vendor.mk)
+$(call inherit-product, vendor/xiaomi/miuicamera-vayu/vayu/vayu-vendor.mk)
 
 # Overlays
 PRODUCT_PACKAGES += \
@@ -13,8 +13,7 @@ PRODUCT_PACKAGES += \
 
 # Priv-app permissions
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/privapp-permissions-miuicamera.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-miuicamera.xml \
-    $(LOCAL_PATH)/configs/privapp-permissions-miuiextraphoto.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-miuiextraphoto.xml
+    $(LOCAL_PATH)/configs/privapp-permissions-miuicamera.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-miuicamera.xml
 
 # Default permissions
 PRODUCT_COPY_FILES += \

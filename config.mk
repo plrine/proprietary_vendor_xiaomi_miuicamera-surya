@@ -4,4 +4,4 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-$(call inherit-product, vendor/xiaomi/miuicamera-surya/device.mk)
+$(call inherit-product, vendor/xiaomi/miuicamera-vayu/device.mk)

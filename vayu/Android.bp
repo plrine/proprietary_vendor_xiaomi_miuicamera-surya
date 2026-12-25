@@ -1,0 +1,123 @@
+//
+// Automatically generated file. DO NOT MODIFY
+//
+
+soong_namespace {
+    imports: [
+        "vendor/xiaomi/miuicamera-vayu",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libcamera_algoup_jni.xiaomi",
+    owner: "xiaomi/miuicamera-vayu",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libcamera_algoup_jni.xiaomi.so",
+            ],
+            shared_libs: [
+                "libandroid",
+                "libandroid_runtime",
+                "libbase",
+                "libbinder",
+                "libcamera_client",
+                "libcamera_metadata",
+                "libcutils",
+                "libgui",
+                "liblog",
+                "libmedia_jni_utils",
+                "libnativehelper",
+                "libnativewindow",
+                "libui",
+                "libutils",
+                "libvndksupport",
+                "android.hidl.token@1.0-utils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libcamera_mianode_jni.xiaomi",
+    owner: "xiaomi/miuicamera-vayu",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libcamera_mianode_jni.xiaomi.so",
+            ],
+            shared_libs: [
+                "libandroid",
+                "libbinder",
+                "libcamera_client",
+                "libcamera_metadata",
+                "libcutils",
+                "libgui",
+                "liblog",
+                "libmedia_jni_utils",
+                "libui",
+                "libutils",
+                "libvndksupport",
+                "libxml2",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "MiuiCamera",
+    owner: "xiaomi/miuicamera-vayu",
+    apk: "proprietary/system_ext/priv-app/MiuiCamera/MiuiCamera.apk",
+    overrides: [
+        "Aperture",
+    ],
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "miui-gson",
+    owner: "xiaomi/miuicamera-vayu",
+    jars: [
+        "proprietary/system_ext/framework/miui-gson.jar",
+    ],
+    system_ext_specific: true,
+}
+
+install_symlink {
+    name: "system_ext_priv-app_MiuiCamera_lib_arm64_libcamera_algoup_jni_xiaomi_so",
+    system_ext_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_algoup_jni.xiaomi.so",
+    symlink_target: "/system_ext/lib64/libcamera_algoup_jni.xiaomi.so",
+}
+
+install_symlink {
+    name: "system_ext_priv-app_MiuiCamera_lib_arm64_libcamera_mianode_jni_xiaomi_so",
+    system_ext_specific: true,
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_mianode_jni.xiaomi.so",
+    symlink_target: "/system_ext/lib64/libcamera_mianode_jni.xiaomi.so",
+}

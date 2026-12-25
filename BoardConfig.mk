@@ -5,9 +5,9 @@
 #
 
 # Inherit from the proprietary version
-include vendor/xiaomi/miuicamera-surya/surya/BoardConfigVendor.mk
+include vendor/xiaomi/miuicamera-vayu/vayu/BoardConfigVendor.mk
 
-MIUICAMERA_PATH := vendor/xiaomi/miuicamera-surya
+MIUICAMERA_PATH := vendor/xiaomi/miuicamera-vayu
 
 # Malloc
 MALLOC_SVELTE := true
